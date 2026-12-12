@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.johntoloknov.internetinstaller",
+      "sha256_cert_fingerprints": [
+        "2E:86:F2:0B:2E:E8:64:74:D2:26:68:C8:B2:6C:2E:DB:8E:3E:E7:26:8A:0D:EB:66:5D:83:26:A7:0B:45:EC:73"
+      ]
+    }
+  }
+]
